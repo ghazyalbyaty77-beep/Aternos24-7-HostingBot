@@ -109,29 +109,29 @@ networks.
 
 Open settings.json and fill in these fields:
 
-```json
-"bot-account": {
-  "username": "YourBotUsername"
+```json hskdbx
+"bot-account":azad11 
+  "username":aead
 }
 
 "server": {
-  "ip": "your.server.ip",
+  "ip":smp1-LxTF.aternos.me:19557
   "port": 25565
 }
 
 "utils": {
   "auto-auth": {
     "enabled": true,
-    "password": "YourAuthPassword"
+    "password":123456789
   }
 }
 ```
 
 Add your Minecraft username to the tp whitelist so only you can move the bot:
 
-```json
+```json hsjdvs
 "chat": {
-  "tpWhitelist": ["YourMinecraftUsername"]
+  "tpWhitelist":qwaszx
 }
 ```
 
