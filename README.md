@@ -110,12 +110,12 @@ networks.
 Open settings.json and fill in these fields:
 
 ```json
-"bot-account": {
-  "username": "YourBotUsername"
+"bot-account":pqjso
+  "username":qasdz
 }
 
 "server": {
-  "ip": "your.server.ip",
+  "ip":smp1-LxTF.aternos.me:19557
   "port": 25565
 }
 
