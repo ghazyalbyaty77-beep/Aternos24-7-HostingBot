@@ -111,28 +111,27 @@ Open settings.json and fill in these fields:
 
 ```json
 "bot-account": {
-  "username": "YourBotUsername"
-}
+  "username":azad11 
+
 
 "server": {
-  "ip": "your.server.ip",
+  "ip":smp1-LxTF.aternos.me:19557
   "port": 25565
 }
 
-"utils": {
-  "auto-auth": {
-    "enabled": true,
-    "password": "YourAuthPassword"
-  }
-}
-```
-
-Add your Minecraft username to the tp whitelist so only you can move the bot:
-
-```json
-"chat": {
-  "tpWhitelist": ["YourMinecraftUsername"]
-}
+"utils":qwrtdw
+  "auto-auth":piknp
+    "enabled":ldnfj
+    "password":123456789
+  hdis
+jskd
+hdjeh
+Add your Minecraft username to the tp whitelist so only you can move the bot:kdvqp
+hejvw
+```json jsodhq
+"chat":kebwd
+  "tpWhitelist":alxbs
+jskds
 ```
 
 Upload all the files to a new GitHub repository when done.
